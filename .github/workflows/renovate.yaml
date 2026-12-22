@@ -41,6 +41,7 @@ jobs:
       contents: write
       issues: write
       pull-requests: write
+      statuses: write
     env:
       RENOVATE_APP_ID: ${{ vars.BOT_APP_ID || secrets.BOT_APP_ID }}
       RENOVATE_APP_PRIVATE_KEY: ${{ secrets.BOT_APP_PRIVATE_KEY }}
